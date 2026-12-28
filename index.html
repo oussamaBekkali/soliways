@@ -14,9 +14,9 @@
   <link rel="canonical" href="https://www.soli-ways.online/">
 <meta name="google-site-verification" content="vLV7cP3GHUuPS5TgNcZ9sLpUBjhlj40VXauA5H2vBMw" />
   <!-- Favicon & mobile -->
-  <link rel="icon" type="image/png" href="assets/img/logo-s.png">
-  <link rel="apple-touch-icon" href="assets/img/logo-s.png">
-  <link rel="manifest" href="site.webmanifest">
+  <link rel="icon" type="image/png" href="/assets/img/logo-s.png">
+  <link rel="apple-touch-icon" href="/assets/img/logo-s.png">
+  <link rel="manifest" href="/site.webmanifest">
   <meta name="theme-color" content="#0b1323">
 
   <!-- Hreflang -->
@@ -45,20 +45,20 @@
   <meta name="twitter:image" content="https://www.soli-ways.online/assets/img/og-soliways-2027.png">
   <meta name="twitter:image:alt" content="SOLIWAYS 2027 - Événement IT & Hackathon Web à Tanger, 13-16 Avril 2027">
 
-  <!-- Google Fonts: Inter (headings) & Manrope (body) -->
+  <!-- Fonts: Space Grotesk (headings) & IBM Plex Sans (body) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap">
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 
-  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet"></noscript>
 
   <!-- Compiled Tailwind CSS (Tailwind CLI build, no CDN) -->
-  <link rel="stylesheet" href="assets/css/app.css">
+  <link rel="stylesheet" href="/assets/css/app.css?v=20261228-hero">
 
   <!-- Alpine.js Application Logic -->
-  <script defer src="assets/js/app.js"></script>
+  <script defer src="/assets/js/app.js"></script>
   <!-- Alpine.js Core (Pinned to v3) -->
   <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.14.3/dist/cdn.min.js" integrity="sha384-iZD2X8o1Zdq0HR5H/7oa8W30WS4No+zWCKUPD7fHRay9I1Gf+C4F8sVmw7zec1wW" crossorigin="anonymous"></script>
 
@@ -418,7 +418,7 @@
     <button x-cloak x-show="mobileOpen" x-transition.opacity @click="closeMobile()" class="soli-nav-overlay" aria-label="Fermer le menu de navigation" tabindex="-1"></button>
     <div class="soli-topbar">
       <div class="soli-topbar-inner">
-        <a href="#accueil" @click="closeMobile()" class="soli-brand" aria-label="SOLIWAYS 2027, Accueil"><img src="assets/img/logo-nav-dark.png" alt="SOLIWAYS" width="193" height="48"></a>
+        <a href="#accueil" @click="closeMobile()" class="soli-brand" aria-label="SOLIWAYS 2027, Accueil"><img src="/assets/img/logo-nav-dark.png" alt="SOLIWAYS" width="193" height="48"></a>
         <nav id="site-navigation" class="soli-navigation" :class="mobileOpen ? 'is-open' : ''" aria-label="Main navigation">
           <div class="soli-nav-links">            <a @click="closeMobile()" href="#accueil" class="soli-nav-link" :class="activeSection === 'accueil' ? 'is-active' : ''" :aria-current="activeSection === 'accueil' ? 'location' : null">Accueil</a>
             <a @click="closeMobile()" href="#a-propos" class="soli-nav-link" :class="activeSection === 'a-propos' ? 'is-active' : ''" :aria-current="activeSection === 'a-propos' ? 'location' : null">&#192; propos</a>
@@ -428,11 +428,11 @@
             <a @click="closeMobile()" href="#pourquoi-participer" class="soli-nav-link" :class="activeSection === 'pourquoi-participer' ? 'is-active' : ''" :aria-current="activeSection === 'pourquoi-participer' ? 'location' : null">Pourquoi participer</a>
             <a @click="closeMobile()" href="#pratique" class="soli-nav-link" :class="activeSection === 'pratique' ? 'is-active' : ''" :aria-current="activeSection === 'pratique' ? 'location' : null">Infos pratiques</a>
             <a @click="closeMobile()" href="#partenaires" class="soli-nav-link" :class="activeSection === 'partenaires' ? 'is-active' : ''" :aria-current="activeSection === 'partenaires' ? 'location' : null">Partenaires</a>
-            <a @click="closeMobile()" href="#inscriptions" class="soli-nav-link">Inscription</a>
-            <a @click="closeMobile()" href="#pratique" class="soli-nav-link">FAQ</a>
+            <a @click="closeMobile()" href="/inscription" class="soli-nav-link">Inscription</a>
+            <a @click="closeMobile()" href="/faq" class="soli-nav-link">FAQ</a>
           </div>
           <div class="soli-nav-actions">
-            <div class="soli-language" aria-label="Language"><span class="soli-language-current" aria-current="page">FR</span><span class="soli-language-divider" aria-hidden="true">|</span><a @click="closeMobile()" href="https://www.soli-ways.online/en" class="soli-language-link">EN</a></div>
+            <div class="soli-language" aria-label="Language"><span class="soli-language-current" aria-current="page">FR</span><span class="soli-language-divider" aria-hidden="true">|</span><a @click="closeMobile()" href="/en" class="soli-language-link">EN</a></div>
             <a @click="closeMobile()" href="#inscriptions" class="soli-registration"><span>Inscriptions bient&#244;t</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7 7 7-7 7"/></svg></a>
           </div>
         </nav>
@@ -445,112 +445,47 @@
   <main class="relative z-10">
 
     <!-- SECTION: Hero & Live Countdown (Hero Organism) -->
-    <section id="accueil" class="relative overflow-hidden pt-28 pb-16 sm:pt-36 sm:pb-24">
-      <div class="relative max-w-7xl mx-auto px-5 sm:px-12">
-        <div class="grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
-
-          <!-- Hero copy -->
-          <div class="lg:col-span-7">
-            <div class="flex flex-wrap items-center gap-2 text-sm text-slate-400">
-              <span>13 — 16 avril 2027</span>
-              <span aria-hidden="true">·</span>
-              <span>SOLICODE, Tanger</span>
-            </div>
-
-            <div class="mt-6 space-y-5">
-              <p class="font-heading text-xs font-black uppercase tracking-[0.22em] text-primary sm:text-sm">
-                The Way to Success
-              </p>
-              <h1 class="font-heading text-[clamp(2.75rem,8vw,5.8rem)] font-extrabold leading-[0.96] tracking-[-0.055em] text-white">
-                SOLIWAYS
-                <span class="mt-2 block text-primary">2027</span>
-              </h1>
-              <p class="max-w-2xl text-xl font-semibold leading-snug text-slate-100 sm:text-2xl lg:text-3xl">
-                Apprendre. Échanger. Créer.
-              </p>
-              <p class="max-w-2xl text-base leading-7 text-slate-300 sm:text-lg">
-                Quatre jours d’ateliers, de rencontres professionnelles et de hackathon web pour explorer les technologies numériques et donner vie à vos idées.
-              </p>
-            </div>
-
+    <section id="accueil" class="soli-hero">
+      <div class="soli-hero-shell">
+        <div class="soli-hero-copy">
+          <p class="soli-hero-kicker">13—16 avril 2027 <span></span> SOLICODE, Tanger</p>
+          <h1>Construisez.<br><em>Partagez.</em><br>Progressez.</h1>
+          <p class="soli-hero-lede">Quatre jours pour apprendre les technologies numériques, rencontrer les acteurs du métier et livrer un prototype au hackathon web.</p>
+          <div class="soli-hero-actions">
+            <a href="#programme" class="soli-primary-action">Découvrir le programme <span aria-hidden="true">↘</span></a>
+            <a href="#inscriptions" class="soli-secondary-action">Voir les inscriptions</a>
           </div>
-
-          <!-- Event countdown panel -->
-          <aside class="lg:col-span-5" aria-label="Compte à rebours jusqu’à l’ouverture">
-            <div class="relative overflow-hidden rounded-[28px] border border-dark-border bg-dark-surface/80 p-5 shadow-card-dark backdrop-blur sm:p-7">
-              <div class="relative flex items-center justify-between gap-4 border-b border-dark-border pb-5">
-                <div>
-                  <p class="text-[10px] font-bold uppercase tracking-[0.18em] text-slate-400">Ouverture officielle</p>
-                  <p class="mt-1 font-heading text-lg font-bold text-white">13 avril · 14 h</p>
-                </div>
-                <span class="inline-flex min-h-9 items-center rounded-full border border-primary/20 bg-primary/10 px-3 text-xs font-bold text-[#65d7dd]">
-                  GMT
-                </span>
-              </div>
-
-              <div class="relative pt-6" x-data="countdown" aria-live="off">
-                <p class="mb-4 text-sm font-semibold text-slate-300">L’événement commence dans</p>
-                <div class="grid grid-cols-4 gap-2" role="timer" aria-label="Temps restant avant l’ouverture">
-                  <div class="rounded-2xl border border-dark-border bg-dark/70 px-1 py-4 text-center">
-                    <span class="block font-heading text-2xl font-black tabular-nums text-primary sm:text-3xl" x-text="days">134</span>
-                    <span class="mt-1 block text-[9px] font-bold uppercase tracking-wider text-slate-400 sm:text-[10px]">Jours</span>
-                  </div>
-                  <div class="rounded-2xl border border-dark-border bg-dark/70 px-1 py-4 text-center">
-                    <span class="block font-heading text-2xl font-black tabular-nums text-white sm:text-3xl" x-text="hours">01</span>
-                    <span class="mt-1 block text-[9px] font-bold uppercase tracking-wider text-slate-400 sm:text-[10px]">Heures</span>
-                  </div>
-                  <div class="rounded-2xl border border-dark-border bg-dark/70 px-1 py-4 text-center">
-                    <span class="block font-heading text-2xl font-black tabular-nums text-white sm:text-3xl" x-text="minutes">45</span>
-                    <span class="mt-1 block text-[9px] font-bold uppercase tracking-wider text-slate-400 sm:text-[10px]">Minutes</span>
-                  </div>
-                  <div class="rounded-2xl border border-dark-border bg-dark/70 px-1 py-4 text-center">
-                    <span class="block font-heading text-2xl font-black tabular-nums text-[#65d7dd] sm:text-3xl" x-text="seconds">00</span>
-                    <span class="mt-1 block text-[9px] font-bold uppercase tracking-wider text-slate-400 sm:text-[10px]">Secondes</span>
-                  </div>
-                </div>
-              </div>
-
-              <ol class="relative mt-6 grid grid-cols-4 gap-2 border-t border-dark-border pt-5" aria-label="Les quatre jours de SOLIWAYS">
-                <li class="min-w-0 text-center">
-                  <span class="block text-sm font-semibold text-white">13 avril</span>
-                  <span class="mt-1 block text-xs text-slate-400">Ouverture</span>
-                </li>
-                <li class="min-w-0 border-l border-dark-border pl-1 text-center">
-                  <span class="block text-sm font-semibold text-white">14 avril</span>
-                  <span class="mt-1 block text-xs text-slate-400">Ateliers</span>
-                </li>
-                <li class="min-w-0 border-l border-dark-border pl-1 text-center">
-                  <span class="block text-sm font-semibold text-white">15 avril</span>
-                  <span class="mt-1 block text-xs text-slate-400">Meetups</span>
-                </li>
-                <li class="min-w-0 border-l border-dark-border pl-1 text-center">
-                  <span class="block text-sm font-semibold text-white">16 avril</span>
-                  <span class="mt-1 block text-xs text-slate-400">Hackathon</span>
-                </li>
-              </ol>
-            </div>
-          </aside>
+          <dl class="soli-hero-proof" aria-label="Chiffres clés">
+            <div><dt>4</dt><dd>jours sur le terrain</dd></div>
+            <div><dt>6</dt><dd>ateliers thématiques</dd></div>
+            <div><dt>1</dt><dd>hackathon web</dd></div>
+          </dl>
         </div>
 
-        <!-- Key event facts -->
-        <div class="mt-12 grid grid-cols-2 rounded-3xl border border-dark-border bg-dark-surface/60 backdrop-blur lg:grid-cols-4">
-          <div class="p-4 text-center sm:p-6">
-            <div class="font-heading text-2xl font-black text-white sm:text-3xl">+1000</div>
-            <div class="mt-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400 sm:text-xs">Participants précédents</div>
+        <aside class="soli-buildboard" aria-label="Vue du programme sur quatre jours">
+          <header class="soli-buildboard-header">
+            <span>Soliways / build log</span>
+            <span class="soli-buildboard-status"><i></i> 2027 ready</span>
+          </header>
+          <div class="soli-buildboard-date">
+            <span class="soli-buildboard-month">avril</span>
+            <strong>13—16</strong>
+            <span class="soli-buildboard-year">2027</span>
           </div>
-          <div class="border-l border-dark-border p-4 text-center sm:p-6">
-            <div class="font-heading text-2xl font-black text-primary sm:text-3xl">4 jours</div>
-            <div class="mt-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400 sm:text-xs">Immersion totale</div>
+          <ol class="soli-buildboard-days">
+            <li><span>01</span><a href="#programme"><strong>Rencontres</strong><small>13 avril · ouverture</small></a></li>
+            <li><span>02</span><a href="#programme"><strong>Ateliers</strong><small>14 avril · pratique</small></a></li>
+            <li><span>03</span><a href="#programme"><strong>Conférences</strong><small>15 avril · échanges</small></a></li>
+            <li><span>04</span><a href="#programme"><strong>Hackathon</strong><small>16 avril · construire</small></a></li>
+          </ol>
+          <div class="soli-buildboard-countdown" x-data="countdown" role="timer" aria-label="Temps restant avant l’ouverture">
+            <span>Ouverture dans</span>
+            <div><b x-text="days">134</b><small>jours</small></div>
+            <div><b x-text="hours">01</b><small>heures</small></div>
+            <div><b x-text="minutes">45</b><small>minutes</small></div>
+            <div><b x-text="seconds">00</b><small>secondes</small></div>
           </div>
-          <div class="border-t border-dark-border p-4 text-center sm:p-6 lg:border-l lg:border-t-0">
-            <div class="font-heading text-2xl font-black text-[#7EA4E8] sm:text-3xl">6 thèmes</div>
-            <div class="mt-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400 sm:text-xs">Ateliers & technologie</div>
-          </div>
-          <div class="border-l border-t border-dark-border p-4 text-center sm:p-6 lg:border-t-0">
-            <div class="font-heading text-2xl font-black text-[#A78BFA] sm:text-3xl">1 hackathon</div>
-            <div class="mt-1 text-[10px] font-semibold uppercase tracking-wider text-slate-400 sm:text-xs">Développement web</div>
-          </div>
-        </div>
+        </aside>
       </div>
     </section>
 
@@ -625,8 +560,8 @@
             <div class="relative z-10 text-center py-6 space-y-3">
               <div class="inline-block p-6 rounded-3xl bg-dark/90 border border-primary/30 shadow-glow-primary group-hover:scale-105 transition duration-300">
                 <picture>
-                  <source srcset="assets/img/logo-darkmode.webp" type="image/webp">
-                  <img src="assets/img/logo-darkmode.png" alt="Logo officiel SOLIWAYS" width="326" height="616" loading="lazy" decoding="async" class="h-44 w-auto mx-auto object-contain drop-shadow-[0_0_20px_rgba(37,166,172,0.45)]">
+                  <source srcset="/assets/img/logo-darkmode.webp" type="image/webp">
+                  <img src="/assets/img/logo-darkmode.png" alt="Logo officiel SOLIWAYS" width="326" height="616" loading="lazy" decoding="async" class="h-44 w-auto mx-auto object-contain drop-shadow-[0_0_20px_rgba(37,166,172,0.45)]">
                 </picture>
               </div>
             </div>
@@ -691,7 +626,7 @@
       </div>
     </section>
 
-        <p class="mt-8 text-center"><a href="#programme" class="font-semibold text-primary underline">Voir le programme complet des quatre jours &rarr;</a></p>
+        <p class="mt-8 text-center"><a href="/programme" class="font-semibold text-primary underline">Voir le programme complet des quatre jours &rarr;</a></p>
     <!-- SECTION: Thématiques (ThemesSection Organism) -->
       <section id="thematiques" class="py-20 sm:py-28 relative">
     <div class="max-w-7xl mx-auto px-6 sm:px-12 space-y-16">
@@ -753,7 +688,7 @@
     </div>
   </section>
 
-      <div class="text-center"><a href="#thematiques" class="font-semibold text-primary underline">Voir les six thématiques en détail &rarr;</a></div>
+      <div class="text-center"><a href="/themes" class="font-semibold text-primary underline">Voir les six thématiques en détail &rarr;</a></div>
     <!-- SECTION: L'équipe (TeamSection Organism) -->
     <section id="equipe" class="py-20 sm:py-28 relative bg-[#0d1424]/75">
       <div class="max-w-7xl mx-auto px-6 sm:px-12">
@@ -805,23 +740,23 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
           <figure class="lg:col-span-7 rounded-3xl overflow-hidden border border-dark-border shadow-card-dark relative group h-full">
             <picture class="block w-full h-full">
-              <source srcset="assets/img/gallery-1.webp" type="image/webp">
-              <img src="assets/img/soliH1%20(2).jfif" alt="Remise de prix et de certificats lors d'une cérémonie de SOLIWAYS" width="1031" height="864" loading="lazy" decoding="async" class="w-full h-full min-h-[280px] sm:min-h-[420px] lg:min-h-[520px] object-cover group-hover:scale-[1.02] transition duration-500">
+              <source srcset="/assets/img/gallery-1.webp" type="image/webp">
+              <img src="/assets/img/soliH1%20(2).jfif" alt="Remise de prix et de certificats lors d'une cérémonie de SOLIWAYS" width="1031" height="864" loading="lazy" decoding="async" class="w-full h-full min-h-[280px] sm:min-h-[420px] lg:min-h-[520px] object-cover group-hover:scale-[1.02] transition duration-500">
             </picture>
             <figcaption class="absolute bottom-0 left-0 right-0 px-4 py-3 bg-gradient-to-t from-black/85 to-transparent text-xs text-slate-300">Cérémonie de remise des prix – Édition précédente</figcaption>
           </figure>
           <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6 h-full">
             <figure class="rounded-3xl overflow-hidden border border-dark-border shadow-card-dark relative group h-full">
               <picture class="block w-full h-full">
-                <source srcset="assets/img/gallery-2.webp" type="image/webp">
-                <img src="assets/img/soliH1%20(3).jfif" alt="Public participant à une édition précédente de SOLIWAYS" width="1280" height="853" loading="lazy" decoding="async" class="w-full h-full min-h-[220px] sm:min-h-[240px] lg:min-h-[250px] object-cover group-hover:scale-[1.02] transition duration-500">
+                <source srcset="/assets/img/gallery-2.webp" type="image/webp">
+                <img src="/assets/img/soliH1%20(3).jfif" alt="Public participant à une édition précédente de SOLIWAYS" width="1280" height="853" loading="lazy" decoding="async" class="w-full h-full min-h-[220px] sm:min-h-[240px] lg:min-h-[250px] object-cover group-hover:scale-[1.02] transition duration-500">
               </picture>
               <figcaption class="absolute bottom-0 left-0 right-0 px-4 py-3 bg-gradient-to-t from-black/85 to-transparent text-xs text-slate-300">Public – Édition précédente</figcaption>
             </figure>
             <figure class="rounded-3xl overflow-hidden border border-dark-border shadow-card-dark relative group h-full">
               <picture class="block w-full h-full">
-                <source srcset="assets/img/gallery-3.webp" type="image/webp">
-                <img src="assets/img/soliH1%20(4).jfif" alt="Équipe présentant un projet lors d'une édition précédente de SOLIWAYS" width="1600" height="1200" loading="lazy" decoding="async" class="w-full h-full min-h-[220px] sm:min-h-[240px] lg:min-h-[250px] object-cover group-hover:scale-[1.02] transition duration-500">
+                <source srcset="/assets/img/gallery-3.webp" type="image/webp">
+                <img src="/assets/img/soliH1%20(4).jfif" alt="Équipe présentant un projet lors d'une édition précédente de SOLIWAYS" width="1600" height="1200" loading="lazy" decoding="async" class="w-full h-full min-h-[220px] sm:min-h-[240px] lg:min-h-[250px] object-cover group-hover:scale-[1.02] transition duration-500">
               </picture>
               <figcaption class="absolute bottom-0 left-0 right-0 px-4 py-3 bg-gradient-to-t from-black/85 to-transparent text-xs text-slate-300">Présentation de projet – Édition précédente</figcaption>
             </figure>
@@ -830,7 +765,7 @@
       </div>
     </section>
 
-        <p class="text-center"><a href="#galerie" class="font-semibold text-primary underline">Voir les éditions précédentes &rarr;</a></p>
+        <p class="text-center"><a href="/editions-precedentes" class="font-semibold text-primary underline">Voir les éditions précédentes &rarr;</a></p>
     <!-- SECTION: Nos partenaires -->
     <section id="partenaires" class="py-14 sm:py-18 relative">
       <div class="max-w-7xl mx-auto px-6 sm:px-12 space-y-8">
@@ -842,14 +777,14 @@
         <div class="flex flex-wrap items-center justify-center gap-4">
           <a href="https://solicode.co/" target="_blank" rel="noopener noreferrer" class="p-6 sm:p-8 rounded-2xl bg-dark-surface/90 border border-dark-border shadow-card-dark flex items-center justify-center max-w-lg w-full sm:w-auto hover:border-primary/40 transition duration-300">
             <picture class="flex items-center justify-center">
-              <source srcset="assets/img/solicode_tanger_cover.webp" type="image/webp">
-              <img src="assets/img/solicode_tanger_cover.png" alt="Logo SOLICODE Tanger" width="2010" height="500" loading="lazy" decoding="async" class="h-20 sm:h-24 md:h-28 w-auto max-w-full object-contain drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]">
+              <source srcset="/assets/img/solicode_tanger_cover.webp" type="image/webp">
+              <img src="/assets/img/solicode_tanger_cover.png" alt="Logo SOLICODE Tanger" width="2010" height="500" loading="lazy" decoding="async" class="h-20 sm:h-24 md:h-28 w-auto max-w-full object-contain drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]">
             </picture>
           </a>
           <a href="https://artvot.com/" target="_blank" rel="noopener noreferrer" class="p-6 sm:p-8 rounded-2xl bg-dark-surface/90 border border-dark-border shadow-card-dark flex items-center justify-center max-w-lg w-full sm:w-auto hover:border-primary/40 transition duration-300">
             <picture class="flex items-center justify-center">
-              <source srcset="assets/img/artvot-logo.webp" type="image/webp">
-              <img src="assets/img/artvot-logo.png" alt="Logo Artvot" width="926" height="768" loading="lazy" decoding="async" class="h-20 sm:h-24 md:h-28 w-auto max-w-full object-contain drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]">
+              <source srcset="/assets/img/artvot-logo.webp" type="image/webp">
+              <img src="/assets/img/artvot-logo.png" alt="Logo Artvot" width="926" height="768" loading="lazy" decoding="async" class="h-20 sm:h-24 md:h-28 w-auto max-w-full object-contain drop-shadow-[0_2px_12px_rgba(0,0,0,0.5)]">
             </picture>
           </a>
         </div>
@@ -902,7 +837,7 @@
             </a>
           </div>
 
-          <p class="relative z-10 text-sm"><a href="#inscriptions" class="font-semibold text-primary underline">Voir la page Inscription &rarr;</a></p>
+          <p class="relative z-10 text-sm"><a href="/inscription" class="font-semibold text-primary underline">Voir la page Inscription &rarr;</a></p>
 
         </div>
 
@@ -1061,7 +996,7 @@
         <!-- Brand Info -->
         <div class="lg:col-span-4 space-y-4">
           <div class="flex items-center gap-3">
-            <img src="assets/img/logo-nav-dark.png" alt="Logo SOLIWAYS" width="193" height="48" loading="lazy" decoding="async" class="h-10 w-auto">
+            <img src="/assets/img/logo-nav-dark.png" alt="Logo SOLIWAYS" width="193" height="48" loading="lazy" decoding="async" class="h-10 w-auto">
           </div>
           <p class="text-sm text-slate-400 max-w-sm leading-relaxed">
             Événement organisé par SOLIWAYS à Tanger du 13 au 16 avril 2027. La technologie au cœur de l’apprentissage et du partage.
@@ -1077,20 +1012,20 @@
           <ul class="space-y-2 text-sm text-slate-400">
             <li><a href="#accueil" class="hover:text-primary transition">Accueil</a></li>
             <li><a href="#a-propos" class="hover:text-primary transition">À propos de SOLIWAYS</a></li>
-            <li><a href="#programme" class="hover:text-primary transition">Programme officiel (4 jours)</a></li>
-            <li><a href="#thematiques" class="hover:text-primary transition">Les 6 thématiques</a></li>
-            <li><a href="#programme" class="hover:text-primary transition">Hackathon web</a></li>
-            <li><a href="#programme" class="hover:text-primary transition">Ateliers</a></li>
-            <li><a href="#equipe" class="hover:text-primary transition">Intervenants</a></li>
-            <li><a href="#inscriptions" class="hover:text-primary transition">Inscription</a></li>
-            <li><a href="#pratique" class="hover:text-primary transition">FAQ</a></li>
-            <li><a href="#galerie" class="hover:text-primary transition">Éditions précédentes</a></li>
-            <li><a href="https://www.soli-ways.online/contact" class="hover:text-primary transition">Contact</a></li>
+            <li><a href="/programme" class="hover:text-primary transition">Programme officiel (4 jours)</a></li>
+            <li><a href="/themes" class="hover:text-primary transition">Les 6 thématiques</a></li>
+            <li><a href="/hackathon" class="hover:text-primary transition">Hackathon web</a></li>
+            <li><a href="/ateliers" class="hover:text-primary transition">Ateliers</a></li>
+            <li><a href="/intervenants" class="hover:text-primary transition">Intervenants</a></li>
+            <li><a href="/inscription" class="hover:text-primary transition">Inscription</a></li>
+            <li><a href="/faq" class="hover:text-primary transition">FAQ</a></li>
+            <li><a href="/editions-precedentes" class="hover:text-primary transition">Éditions précédentes</a></li>
+            <li><a href="/contact" class="hover:text-primary transition">Contact</a></li>
             <li><a href="#equipe" class="hover:text-primary transition">Public concerné</a></li>
             <li><a href="#pourquoi-participer" class="hover:text-primary transition">Pourquoi participer ?</a></li>
             <li><a href="#partenaires" class="hover:text-primary transition">Partenaires & Sponsors</a></li>
             <li><a href="#pratique" class="hover:text-primary transition">Informations pratiques & FAQ</a></li>
-            <li><a href="https://www.soli-ways.online/en" class="hover:text-primary transition">English version</a></li>
+            <li><a href="/en" class="hover:text-primary transition">English version</a></li>
           </ul>
         </div>
 
